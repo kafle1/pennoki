@@ -11,11 +11,11 @@ Type "momo 180 esewa" and it fills in the rest. With the free AI helper you can 
 [![Latest release](https://img.shields.io/github/v/release/kafle1/pennoki?style=flat-square&color=0A4736&label=release)](https://github.com/kafle1/pennoki/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/kafle1/pennoki/total?style=flat-square&color=0A4736)](https://github.com/kafle1/pennoki/releases)
 
-[**Website**](https://pennoki.pages.dev) · [**Open in browser**](https://app.pennoki.pages.dev) · [**Download**](#download) · [**Guide**](GUIDE.md) · [**Privacy**](https://pennoki.pages.dev/privacy/)
+[**Website**](https://pennoki.saarathiacademy.com.np) · [**Open in browser**](https://pennoki-app.saarathiacademy.com.np) · [**Download**](#download) · [**Guide**](GUIDE.md) · [**Privacy**](https://pennoki.saarathiacademy.com.np/privacy/)
 
 <br>
 
-<a href="https://pennoki.pages.dev/#film"><img src="docs/film.gif" alt="Pennoki in action: type it, say it, snap it, share it, ask it, send it" width="360"></a>
+<a href="https://pennoki.saarathiacademy.com.np/#film"><img src="docs/film.gif" alt="Pennoki in action: type it, say it, snap it, share it, ask it, send it" width="360"></a>
 
 <img src="docs/screens.png" alt="Typing momo 180 esewa, an answer about food spending, the month so far, and a statement for a friend" width="100%">
 
@@ -27,12 +27,12 @@ Type "momo 180 esewa" and it fills in the rest. With the free AI helper you can 
 
 | Device | File | How to install |
 |---|---|---|
-| **Android** | [`Pennoki-android.apk`](https://pennoki.pages.dev/get/Pennoki-android.apk) | Open it on your phone and allow the install. If Google Play Protect asks to scan it, tap Scan app, then Install. It asks to read bank SMS and notifications, which stay on your phone, so some phones refuse it. Android 7.0 or newer |
-| **iPhone** | [`Pennoki-iphone.ipa`](https://pennoki.pages.dev/get/Pennoki-iphone.ipa) | Not on the App Store yet. Open [the web app](https://app.pennoki.pages.dev) in Safari and Add to Home Screen, or sideload the file with Sideloadly. iOS 15 or newer |
-| **Mac** | [`Pennoki-macos.dmg`](https://pennoki.pages.dev/get/Pennoki-macos.dmg) | Drag to Applications. macOS 12 or newer. It isn't signed yet, so the first open is blocked. Go to System Settings, Privacy & Security, and click Open Anyway |
-| **Windows** | [`Pennoki-windows.zip`](https://pennoki.pages.dev/get/Pennoki-windows.zip) | Unzip and run `pennoki.exe`. It isn't signed yet, so Windows says it protected your PC the first time. Click More info, then Run anyway |
-| **Linux** | [`Pennoki-linux-x64.tar.gz`](https://pennoki.pages.dev/get/Pennoki-linux-x64.tar.gz) | Extract and run `./pennoki` |
-| **Browser** | [app.pennoki.pages.dev](https://app.pennoki.pages.dev) | Nothing to install |
+| **Android** | [`Pennoki-android.apk`](https://pennoki.saarathiacademy.com.np/get/Pennoki-android.apk) | Open it on your phone and allow the install. If Google Play Protect asks to scan it, tap Scan app, then Install. It asks to read bank SMS and notifications, which stay on your phone, so some phones refuse it. Android 7.0 or newer |
+| **iPhone** | [`Pennoki-iphone.ipa`](https://pennoki.saarathiacademy.com.np/get/Pennoki-iphone.ipa) | Not on the App Store yet. Open [the web app](https://pennoki-app.saarathiacademy.com.np) in Safari and Add to Home Screen, or sideload the file with Sideloadly. iOS 15 or newer |
+| **Mac** | [`Pennoki-macos.dmg`](https://pennoki.saarathiacademy.com.np/get/Pennoki-macos.dmg) | Drag to Applications. macOS 12 or newer. It isn't signed yet, so the first open is blocked. Go to System Settings, Privacy & Security, and click Open Anyway |
+| **Windows** | [`Pennoki-windows.zip`](https://pennoki.saarathiacademy.com.np/get/Pennoki-windows.zip) | Unzip and run `pennoki.exe`. It isn't signed yet, so Windows says it protected your PC the first time. Click More info, then Run anyway |
+| **Linux** | [`Pennoki-linux-x64.tar.gz`](https://pennoki.saarathiacademy.com.np/get/Pennoki-linux-x64.tar.gz) | Extract and run `./pennoki` |
+| **Browser** | [pennoki-app.saarathiacademy.com.np](https://pennoki-app.saarathiacademy.com.np) | Nothing to install |
 
 Every file is on the [latest release](https://github.com/kafle1/pennoki/releases/latest) page too.
 
@@ -43,7 +43,7 @@ Every file is on the [latest release](https://github.com/kafle1/pennoki/releases
 
 Install the new file over the old app. **Don't uninstall first**, on a phone that deletes your data. From 2.3 on, Pennoki shows a card on Home when a new version is out and installs it for you.
 
-On Android, `Pennoki-android.apk` installs over every older Pennoki. If yours is 1.x, install [2.4.2](https://github.com/kafle1/pennoki/releases/tag/v2.4.2) and open it once first: it brings your old entries along, and newer ones can't read them. The other exception: if you have 1.3, or got 2.0.0 or 2.0.1 from `Pennoki-android.apk`, take [`Pennoki-android-for-1.3-and-2.0.apk`](https://pennoki.pages.dev/get/Pennoki-android-for-1.3-and-2.0.apk) once instead. Those were installed under a different app id, and a phone only updates an app with the same id.
+On Android, `Pennoki-android.apk` installs over every older Pennoki. If yours is 1.x, install [2.4.2](https://github.com/kafle1/pennoki/releases/tag/v2.4.2) and open it once first: it brings your old entries along, and newer ones can't read them. The other exception: if you have 1.3, or got 2.0.0 or 2.0.1 from `Pennoki-android.apk`, take [`Pennoki-android-for-1.3-and-2.0.apk`](https://pennoki.saarathiacademy.com.np/get/Pennoki-android-for-1.3-and-2.0.apk) once instead. Those were installed under a different app id, and a phone only updates an app with the same id.
 
 </details>
 
@@ -81,7 +81,7 @@ Sync is optional. You sign in with Google, and a random key made on your device 
 - Bill photos stay on the device they were taken on.
 - If two devices change the same entry, the newest change wins.
 
-When it opens, Pennoki asks GitHub for the latest version number so it can tell you about updates. That request carries nothing about you or your money. The browser version asks its own site instead. When something breaks, the report stays on your device unless you tap Send. The [privacy page](https://pennoki.pages.dev/privacy/) has the rest.
+When it opens, Pennoki asks GitHub for the latest version number so it can tell you about updates. That request carries nothing about you or your money. The browser version asks its own site instead. When something breaks, the report stays on your device unless you tap Send. The [privacy page](https://pennoki.saarathiacademy.com.np/privacy/) has the rest.
 
 ## Credits
 

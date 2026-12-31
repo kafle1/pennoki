@@ -113,9 +113,9 @@ Your repeats are in Settings under **Repeating entries**. Tap one to change it, 
 
 ## Sync your devices
 
-Sync is optional. In Settings, tap **Continue with Google**. Then do the same with the same Google account on your other phone, computer or at [app.pennoki.pages.dev](https://app.pennoki.pages.dev).
+Sync is optional. In Settings, tap **Continue with Google**. Then do the same with the same Google account on your other phone, computer or at [pennoki-app.saarathiacademy.com.np](https://pennoki-app.saarathiacademy.com.np).
 
-Your entries are encrypted on the device with a private key before they're sent. The key is on your devices and in a hidden folder in your Google Drive, so a new device finds it by itself. We never get it, so we can't read your entries. The [privacy page](https://pennoki.pages.dev/privacy/) says what the server does see. If a device ever asks for the key, open Settings on a device that syncs, tap your email, then **Show sync key**.
+Your entries are encrypted on the device with a private key before they're sent. The key is on your devices and in a hidden folder in your Google Drive, so a new device finds it by itself. We never get it, so we can't read your entries. The [privacy page](https://pennoki.saarathiacademy.com.np/privacy/) says what the server does see. If a device ever asks for the key, open Settings on a device that syncs, tap your email, then **Show sync key**.
 
 Bill photos stay on the device they were taken on.
 

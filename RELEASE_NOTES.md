@@ -1,5 +1,11 @@
 Pennoki is a private money diary. It works offline and keeps everything on your device, unless you turn on sync.
 
+**New in 2.11.0**
+- Pennoki has a new address, https://pennoki.saarathiacademy.com.np, and in the browser it opens at https://pennoki-app.saarathiacademy.com.np. If you use it in a browser, open the old address once and tap Move on Home. Your entries, photos and settings come along. The apps on your phone and computer need nothing.
+- Pennoki is a Saarathi product. Settings says so, under Help.
+- On Android, every update opens a fresh install screen. An old "App not installed" screen could come back before.
+- The update card tells you to tap Scan app when Google asks to scan the update.
+
 **New in 2.10.0**
 - Each payment says who got the money and what it was for. "FPY/IBFT/SITA SHARMA/ghar bhada" becomes "Sita Sharma, ghar bhada" under Rent & home, and "FPQR-SABZI MANDI" goes under Groceries. Two small AIs on your phone do that, with no internet.
 - The note after a payment names the shop and the category, and what is left when your bank told it. It shows at the top of the screen and makes no sound.
@@ -66,15 +72,15 @@ Coming from an older version? The [notes of every release](https://github.com/ka
 **Which file do I download?**
 - Android: `Pennoki-android.apk`
 - Android, if you first installed Spendrix 1.3, 2.0.0 or 2.0.1: `Pennoki-android-for-1.3-and-2.0.apk`
-- iPhone: open https://app.pennoki.pages.dev in Safari and Add to Home Screen, or install `Pennoki-iphone.ipa` with Sideloadly
+- iPhone: open https://pennoki-app.saarathiacademy.com.np in Safari and Add to Home Screen, or install `Pennoki-iphone.ipa` with Sideloadly
 - Mac: `Pennoki-macos.dmg`
 - Windows: `Pennoki-windows.zip`, unzip it and run `pennoki.exe`
 - Linux: `Pennoki-linux-x64.tar.gz`, extract it and run `./pennoki`
-- Browser: open https://app.pennoki.pages.dev, nothing to download
+- Browser: open https://pennoki-app.saarathiacademy.com.np, nothing to download
 
 **Good to know**
 - Install the new file over the old app. Don't uninstall first, or your data goes with it.
-- On Android 7.0 with version 2.5 or older, Update inside the app can't download this. Get the file from https://pennoki.pages.dev once. After that it works.
+- On Android 7.0 with version 2.5 or older, Update inside the app can't download this. Get the file from https://pennoki.saarathiacademy.com.np once. After that it works.
 - If Pennoki opens empty after an update on Android, install the other Android file instead.
 - Still on Spendrix 1.x? Install [2.4.2](https://github.com/kafle1/pennoki/releases/tag/v2.4.2) and open it once first. It brings your old entries along, and newer ones can't read them.
 - On a Mac, delete the old Spendrix from Applications. Your entries stay.
